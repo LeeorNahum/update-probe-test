@@ -3,7 +3,7 @@ name: tab-cost-average
 description: A trial. Nothing to use.
 ---
 
-Change 0.
+Change 1798594212563.
 
  f3d3a5c5
 about then then writes 93a5b321
